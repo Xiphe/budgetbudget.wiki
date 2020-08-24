@@ -29,9 +29,9 @@ See all possible syntax in the [documentation of expr-eval](https://github.com/s
 
 ## Use other budget values/amounts
 
-Nearly every value displayed in the BudgetBudget Interface can be accessed in BudgetInputs using a getter.
-
-`spend()` for example will resolve to the amount that has been spend in this category, this month.
+Nearly every value displayed in the BudgetBudget Interface can be accessed in BudgetInputs using a getter.  
+`spend()` for example will resolve to the amount that has been spend in this category, this month.  
+These can also be used in combination with math.
 
 ### Parameters
 
@@ -56,16 +56,23 @@ the getter functions take two sorts of parameters:
 
 All parameters are optional
 
-- budgeted(cat | time, time)
-- spend(cat | time, time)
-- balance(cat | time, time)
-- available(time)
-- income(time)
-- toBudget(time)
-- overspend(time)
-- uncategorized(time)
+- `budgeted(cat | time, time)`  
+  The budgeted amount of a category. Defaults to current category in this month.
+- `spend(cat | time, time)`  
+  The amount spend in a category. Defaults to current category in this month.
+- `balance(cat | time, time)`  
+  The balance a category. Defaults to current category in this month.
+- `available(time)`  
+  The total amount available in a month, which is the combination of this months `income` + last months `toBudget`. Defaults to this month.
+- `income(time)`  
+  The income available in a month. Defaults to this month.
+- `toBudget(time)`  
+  The un-budgeted or over-budgeted amount of a month. Defaults to this month.
+- `overspend(time)`  
+  The overspend amount of a month. Defaults to this month.
+- `uncategorized(time)`  
+  The sum of uncategorized transactions of a month. Defaults to this month.
 
-Note that 
 
 ## Disable direct assigning of value
 
