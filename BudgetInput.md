@@ -76,3 +76,5 @@ All parameters are optional
 
 ## Disable direct assigning of value
 
+Normally all amounts are updated while entering a value into a BudgetInput.  
+In some cases this is irritating and therefore can be disabled by prefixing the value with a single `=`.
