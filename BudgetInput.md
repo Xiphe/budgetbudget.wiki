@@ -78,3 +78,8 @@ All parameters are optional
 
 Normally all amounts are updated while entering a value into a BudgetInput.  
 In some cases this is irritating and therefore can be disabled by prefixing the value with a single `=`.
+
+<details>
+  <summary>Show me how this would look</summary>
+  <img src="https://user-images.githubusercontent.com/911218/91042201-abd64400-e611-11ea-88ef-8cc7ee841246.gif" alt="budget value being prefixed with '=' to stop direct assigning" />
+</details>
