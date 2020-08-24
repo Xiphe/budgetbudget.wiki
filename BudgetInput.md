@@ -83,3 +83,5 @@ In some cases this is irritating and therefore can be disabled by prefixing the 
   <summary>Show me how this would look</summary>
   <img src="https://user-images.githubusercontent.com/911218/91042201-abd64400-e611-11ea-88ef-8cc7ee841246.gif" alt="budget value being prefixed with '=' to stop direct assigning" />
 </details>
+
+Direct assignment is also automatically disabled once the input value uses [complex math](#how-to-do-math-in-budgetinputs) or [accesses other budget values](#use-other-budget-valuesamounts).
